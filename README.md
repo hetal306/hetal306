@@ -26,47 +26,26 @@
 
 <h2>Tech stack</h2>
 
-<table align="center">
-  <tr>
-    <th>Languages</th>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java&theme=dark">
-        <img alt="Java" height="40" src="https://skillicons.dev/icons?i=java&theme=light">
-      </picture>
-    </td>
-    <td>
-      <img alt="SQL" height="28" src="https://img.shields.io/badge/SQL-59636E?style=for-the-badge">
-    </td>
-  </tr>
-  <tr>
-    <th>Test frameworks</th>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=selenium&theme=dark">
-        <img alt="Selenium" height="40" src="https://skillicons.dev/icons?i=selenium&theme=light">
-      </picture>
-    </td>
-    <td>
-      <img alt="REST Assured" height="28" src="https://img.shields.io/badge/REST%20Assured-2F6F4F?style=for-the-badge">
-      <img alt="TestNG" height="28" src="https://img.shields.io/badge/TestNG-B4530A?style=for-the-badge">
-      <img alt="JUnit 5" height="28" src="https://img.shields.io/badge/JUnit%205-1F7A45?style=for-the-badge&logo=junit5&logoColor=white">
-    </td>
-  </tr>
-  <tr>
-    <th>Tools</th>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postman%2Cjenkins%2Cgradle%2Cmaven&theme=dark">
-        <img alt="Postman, Jenkins, Gradle, Maven" height="40" src="https://skillicons.dev/icons?i=postman%2Cjenkins%2Cgradle%2Cmaven&theme=light">
-      </picture>
-    </td>
-    <td>
-      <img alt="JMeter" height="28" src="https://img.shields.io/badge/JMeter-B01E24?style=for-the-badge&logo=apachejmeter&logoColor=white">
-      <img alt="Jira" height="28" src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white">
-    </td>
-  </tr>
-</table>
+<p>
+  <b>Languages</b><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java&theme=dark"><img alt="Java" height="32" align="middle" src="https://skillicons.dev/icons?i=java&theme=light"></picture>
+  <img alt="SQL" height="32" align="middle" src="https://img.shields.io/badge/SQL-59636E?style=for-the-badge">
+</p>
+
+<p>
+  <b>Test frameworks</b><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=selenium&theme=dark"><img alt="Selenium" height="32" align="middle" src="https://skillicons.dev/icons?i=selenium&theme=light"></picture>
+  <img alt="REST Assured" height="32" align="middle" src="https://img.shields.io/badge/REST%20Assured-2F6F4F?style=for-the-badge">
+  <img alt="TestNG" height="32" align="middle" src="https://img.shields.io/badge/TestNG-B4530A?style=for-the-badge">
+  <img alt="JUnit 5" height="32" align="middle" src="https://img.shields.io/badge/JUnit%205-1F7A45?style=for-the-badge&logo=junit5&logoColor=white">
+</p>
+
+<p>
+  <b>Tools</b><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postman%2Cjenkins%2Cgradle%2Cmaven&theme=dark"><img alt="Postman, Jenkins, Gradle, Maven" height="32" align="middle" src="https://skillicons.dev/icons?i=postman%2Cjenkins%2Cgradle%2Cmaven&theme=light"></picture>
+  <img alt="JMeter" height="32" align="middle" src="https://img.shields.io/badge/JMeter-B01E24?style=for-the-badge&logo=apachejmeter&logoColor=white">
+  <img alt="Jira" height="32" align="middle" src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white">
+</p>
 
 <h2>Featured projects</h2>
 
