@@ -74,24 +74,7 @@
 <table align="center">
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/hetal306/java-selenium-grid-framework"><img alt="Preview of java-selenium-grid-framework" src="https://opengraph.githubassets.com/1/hetal306/java-selenium-grid-framework"></a>
-      <h3>java-selenium-grid-framework</h3>
-      <p>Java test automation framework: parallel UI tests on Selenium Grid, REST Assured API tests, SQL quality gate, Allure</p>
-      <p>
-        <img alt="Java" src="https://img.shields.io/badge/Java-0969DA?style=flat-square">
-        <img alt="allure-report" src="https://img.shields.io/badge/allure--report-59636E?style=flat-square">
-        <img alt="github-actions" src="https://img.shields.io/badge/github--actions-59636E?style=flat-square">
-        <img alt="rest-assured" src="https://img.shields.io/badge/rest--assured-59636E?style=flat-square">
-        <img alt="selenium" src="https://img.shields.io/badge/selenium-59636E?style=flat-square">
-        <img alt="selenium-grid" src="https://img.shields.io/badge/selenium--grid-59636E?style=flat-square">
-        <img alt="test-automation" src="https://img.shields.io/badge/test--automation-59636E?style=flat-square">
-        <img alt="testng" src="https://img.shields.io/badge/testng-59636E?style=flat-square">
-      </p>
-      <p><img alt="Last commit" src="https://img.shields.io/github/last-commit/hetal306/java-selenium-grid-framework?style=flat-square&color=59636E"></p>
-      <p><a href="https://github.com/hetal306/java-selenium-grid-framework">Code</a></p>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/hetal306/home-expense-tracker"><img alt="Preview of home-expense-tracker" src="https://opengraph.githubassets.com/1/hetal306/home-expense-tracker"></a>
+      <a href="https://github.com/hetal306/home-expense-tracker"><img alt="Preview of home-expense-tracker" src="https://raw.githubusercontent.com/hetal306/home-expense-tracker/main/assets/cover.png"></a>
       <h3>home-expense-tracker</h3>
       <p>Spring Boot API that imports bank statement PDFs, checks the balance to the cent and skips duplicates</p>
       <p>
@@ -106,6 +89,23 @@
       </p>
       <p><img alt="Last commit" src="https://img.shields.io/github/last-commit/hetal306/home-expense-tracker?style=flat-square&color=59636E"></p>
       <p><a href="https://github.com/hetal306/home-expense-tracker">Code</a></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/hetal306/java-selenium-grid-framework"><img alt="Preview of java-selenium-grid-framework" src="https://raw.githubusercontent.com/hetal306/java-selenium-grid-framework/main/assets/cover.png"></a>
+      <h3>java-selenium-grid-framework</h3>
+      <p>Java test automation framework: parallel UI tests on Selenium Grid, REST Assured API tests, SQL quality gate, Allure</p>
+      <p>
+        <img alt="Java" src="https://img.shields.io/badge/Java-0969DA?style=flat-square">
+        <img alt="allure-report" src="https://img.shields.io/badge/allure--report-59636E?style=flat-square">
+        <img alt="github-actions" src="https://img.shields.io/badge/github--actions-59636E?style=flat-square">
+        <img alt="rest-assured" src="https://img.shields.io/badge/rest--assured-59636E?style=flat-square">
+        <img alt="selenium" src="https://img.shields.io/badge/selenium-59636E?style=flat-square">
+        <img alt="selenium-grid" src="https://img.shields.io/badge/selenium--grid-59636E?style=flat-square">
+        <img alt="test-automation" src="https://img.shields.io/badge/test--automation-59636E?style=flat-square">
+        <img alt="testng" src="https://img.shields.io/badge/testng-59636E?style=flat-square">
+      </p>
+      <p><img alt="Last commit" src="https://img.shields.io/github/last-commit/hetal306/java-selenium-grid-framework?style=flat-square&color=59636E"></p>
+      <p><a href="https://github.com/hetal306/java-selenium-grid-framework">Code</a></p>
     </td>
   </tr>
 </table>
