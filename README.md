@@ -57,8 +57,8 @@
     <th>Tools</th>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postman,jenkins,gradle,maven&theme=dark">
-        <img alt="Postman, Jenkins, Gradle, Maven" height="40" src="https://skillicons.dev/icons?i=postman,jenkins,gradle,maven&theme=light">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postman%2Cjenkins%2Cgradle%2Cmaven&theme=dark">
+        <img alt="Postman, Jenkins, Gradle, Maven" height="40" src="https://skillicons.dev/icons?i=postman%2Cjenkins%2Cgradle%2Cmaven&theme=light">
       </picture>
     </td>
     <td>

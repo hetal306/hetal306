@@ -38,7 +38,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&custom_title=GitHub stats&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,contribs&card_width=420&${{ env.STATS_LIGHT }}
+          options: username=${{ github.repository_owner }}&custom_title=GitHub stats&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,contribs&card_width=420&disable_animations=true&${{ env.STATS_LIGHT }}
           path: profile/stats-light.svg
           fail_on_error: "true"
 
@@ -46,7 +46,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&custom_title=GitHub stats&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,contribs&card_width=420&${{ env.STATS_DARK }}
+          options: username=${{ github.repository_owner }}&custom_title=GitHub stats&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,contribs&card_width=420&disable_animations=true&${{ env.STATS_DARK }}
           path: profile/stats-dark.svg
           fail_on_error: "true"
 
@@ -54,7 +54,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&exclude_repo=${{ github.repository_owner }}&card_width=420&${{ env.STATS_LIGHT }}
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&exclude_repo=${{ github.repository_owner }}&card_width=420&disable_animations=true&${{ env.STATS_LIGHT }}
           path: profile/top-langs-light.svg
           fail_on_error: "true"
 
@@ -62,7 +62,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&exclude_repo=${{ github.repository_owner }}&card_width=420&${{ env.STATS_DARK }}
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&exclude_repo=${{ github.repository_owner }}&card_width=420&disable_animations=true&${{ env.STATS_DARK }}
           path: profile/top-langs-dark.svg
           fail_on_error: "true"
 
