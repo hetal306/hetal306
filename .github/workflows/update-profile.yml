@@ -1,0 +1,104 @@
+name: Update profile
+
+# Keeps the profile README current: lists the projects from the live repositories, draws the stats as
+# SVG files, and commits what changed. The README never depends on a public stats server.
+# One job for everything: separate workflows would race each other on git push.
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # every 3 hours; not on the full hour, when GitHub's queue is busiest
+  workflow_dispatch:
+
+permissions:
+  contents: write            # to commit the README and the SVGs; the default GITHUB_TOKEN is enough
+
+concurrency:
+  group: update-profile
+
+env:
+  # GitHub's own light and dark colours, so the cards match the page around them
+  STATS_LIGHT: bg_color=ffffff&title_color=1f2328&text_color=59636e&icon_color=0969da&border_color=d1d9e0
+  STATS_DARK: bg_color=0d1117&title_color=f0f6fc&text_color=9198a1&icon_color=4493f8&border_color=3d444d
+  STREAK_LIGHT: background=ffffff&border=d1d9e0&stroke=d1d9e0&ring=0969da&fire=0969da&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=1f2328&sideLabels=1f2328&dates=59636e
+  STREAK_DARK: background=0d1117&border=3d444d&stroke=3d444d&ring=4493f8&fire=4493f8&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=f0f6fc&sideLabels=f0f6fc&dates=9198a1
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Projects
+        run: node scripts/update-projects.mjs "$GITHUB_REPOSITORY_OWNER"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      # Third-party actions are pinned to a commit, because this job can write to the repository.
+      - name: Stats card (light)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&custom_title=GitHub stats&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,contribs&card_width=420&${{ env.STATS_LIGHT }}
+          path: profile/stats-light.svg
+          fail_on_error: "true"
+
+      - name: Stats card (dark)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&custom_title=GitHub stats&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,contribs&card_width=420&${{ env.STATS_DARK }}
+          path: profile/stats-dark.svg
+          fail_on_error: "true"
+
+      - name: Top languages card (light)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&exclude_repo=${{ github.repository_owner }}&card_width=420&${{ env.STATS_LIGHT }}
+          path: profile/top-langs-light.svg
+          fail_on_error: "true"
+
+      - name: Top languages card (dark)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&exclude_repo=${{ github.repository_owner }}&card_width=420&${{ env.STATS_DARK }}
+          path: profile/top-langs-dark.svg
+          fail_on_error: "true"
+
+      - name: Streak card (light)
+        uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
+        with:
+          options: user=${{ github.repository_owner }}&timezone=Europe/Berlin&disable_animations=true&card_width=850&${{ env.STREAK_LIGHT }}
+          path: profile/streak-light.svg
+
+      - name: Streak card (dark)
+        uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
+        with:
+          options: user=${{ github.repository_owner }}&timezone=Europe/Berlin&disable_animations=true&card_width=850&${{ env.STREAK_DARK }}
+          path: profile/streak-dark.svg
+
+      - name: Activity graph (light and dark)
+        run: node scripts/activity-graph.mjs "$GITHUB_REPOSITORY_OWNER"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Contribution snake (light and dark)
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile/snake-light.svg?palette=github-light
+            profile/snake-dark.svg?palette=github-dark
+
+      - name: Commit changes
+        run: |
+          git add README.md profile
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update profile"
+          git push
