@@ -17,7 +17,7 @@
       <ul>
         <li>I build UI and API test frameworks in Java, with parallel browsers, reports and quality gates in CI.</li>
         <li>I also work with Postman for API checks, JMeter for load tests, and SQL for checking data.</li>
-        <li>Currently working on <!-- current:start --><a href="https://github.com/hetal306/java-selenium-grid-framework">java-selenium-grid-framework</a><!-- current:end -->.</li>
+        <li>Currently working on <!-- current:start --><a href="https://github.com/hetal306/home-expense-tracker">home-expense-tracker</a><!-- current:end -->.</li>
         <li>Based in Germany and open to QA Automation and SDET roles.</li>
       </ul>
     </td>
