@@ -23,7 +23,7 @@
                 <!-- Total Contributions big number -->
                 <g transform='translate(141.66666666667, 48)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#1f2328' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='opacity: 1; opacity: 1;'>
-                        45
+                        46
                     </text>
                 </g>
 
@@ -52,7 +52,7 @@
                 <!-- Current Streak range -->
                 <g transform='translate(425, 145)'>
                     <text x='0' y='21' stroke-width='0' text-anchor='middle' fill='#59636e' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='12px' font-style='normal' style='opacity: 1; opacity: 1;'>
-                        Dec 12
+                        Dec 14
                     </text>
                 </g>
 
